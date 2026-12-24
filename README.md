@@ -1,13 +1,12 @@
-# Hi, I’m Nguyễn Công Đôn 👋
+# Hi, I’m Nguyễn Công Đôn! 👋
 
-I’ve completed my studies in Data Engineering, and I love to code in my spare time. I enjoy building small tools that make everyday tasks easier, whether that’s learning new words or keeping track of information at work.
+I love learning new things, playing with code, and sharing what I make. If a little tool helps someone learn or saves them a few clicks, that’s a win! 🌱
 
-I use this space to share what I build and learn. Over time, I hope to contribute to open-source and community projects that make a practical difference in people’s lives.
+## Projects
 
-## A couple of things I’ve built
-
-- [MindVocab](https://github.com/CongDon1207/mindvocab) helps learners save new words and review them at spaced intervals.
-- [UtilityTrack](https://github.com/CongDon1207/UtilityTrack) is a demo that makes it easier to track electricity use and company vehicles in one place.
+- Save new words and review them with spaced repetition. [MindVocab](https://github.com/CongDon1207/mindvocab)
+- Translate YouTube captions into Vietnamese and hear them read aloud. [YouTube VietDub](https://github.com/CongDon1207/youtube-vietdub-extension)
+- Look up English words as you browse and save them as flashcards. [VocaSnap](https://github.com/CongDon1207/VocaSnap)
 
 [Browse my repositories](https://github.com/CongDon1207?tab=repositories)
 
