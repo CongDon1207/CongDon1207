@@ -1,61 +1,29 @@
-<img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=280&section=header&text=CongDon1207&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Data%20Engineering%20Student&descAlignY=51&descAlign=62" />
+# Nguyễn Công Đôn
 
-<h1 align="center">Hello, I'm Don&nbsp;👋</h1>
+**Software Development · Data Engineering**
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&center=true&vCenter=true&width=460&lines=Data+Engineering+Student;Big+Data+Enthusiast;Open+Source+Learner" alt="typing intro" />
-</p>
+I build web applications, REST APIs, and data dashboards. I completed the Data Engineering program at Ho Chi Minh City University of Technology and Education (HCMUTE).
 
+I work in IT support and built an internal demo to replace spreadsheet-based tracking of electricity usage and company vehicles. During my software development internship, I built responsive React interfaces and Node.js APIs for internal applications in a manufacturing environment.
 
-### 🧑‍💻 About Me
+## Featured projects
 
-- 🎓 **Data Engineering** student specializing in building **data pipelines** & **lakehouses**.
-- 🔭 Currently diving deep into **Data Lakehouse** research.
-- 🌱 Always interested in **AI** and new technologies.
-- 📝 Favorite programming language: **Python**.
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [UtilityTrack](https://github.com/CongDon1207/UtilityTrack) | Internal demo for tracking electricity usage, vehicle mileage, and fuel costs, with dashboards and Excel exports. | React, TypeScript, NestJS, TypeORM, Oracle Database, ExcelJS |
+| [Retail Video Analytics](https://github.com/CongDon1207/retail-video-analytics) | Two-person project that turns retail camera events into live heatmaps, dwell-time metrics, and queue detection. A separate lakehouse pipeline supports historical analysis. | Python, YOLO11, Apache Pulsar, Apache Flink, Redis, Apache Iceberg, React |
+| [NYC Taxi Lakehouse](https://github.com/CongDon1207/NYC-Taxi-Lakehouse) | Replays NYC taxi trip records as a stream to analyze peak hours and high-demand pickup and drop-off zones. | Kafka, Spark Structured Streaming, Delta Lake, Trino |
+| [SQL Data Warehouse](https://github.com/CongDon1207/sql-data-warehouse) | Integrates CRM and ERP data into a sales data warehouse with a star schema and Power BI dashboards. | SQL Server, T-SQL, SSIS, SSAS, Power BI |
 
-### 📂 Featured Projects
+## Skills
 
-| Project                                                                 | Brief Description                                                                                                                                                                                      |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [NYC-Taxi-Lakehouse](https://github.com/CongDon1207/NYC-Taxi-Lakehouse) | A Big Data streaming project that simulates real-time NYC taxi data flow using Kafka, Spark, and Delta Lake. It analyzes peak hours, high-demand zones, driver performance, and ride-sharing behavior. |
-| [UTE_BookStore](https://github.com/CongDon1207/UTE_BookStore)           | An online bookstore application built with Spring Boot. It provides complete functionality for buyers, sellers, and administrators, including product management, orders, and user accounts.           |
-| [mindvocab](https://github.com/CongDon1207/mindvocab)                   | A vocabulary learning and management app that helps users store, review, and memorize words effectively.                                                                                               |
+- **Web development:** TypeScript, JavaScript, React, Node.js, NestJS, REST APIs
+- **Data and reporting:** Python, SQL, Oracle Database, SQL Server, Redis, Power BI, Apache Superset
+- **Tools and deployment:** Git, Docker, Windows Server, IIS, PM2
 
+[Browse my repositories](https://github.com/CongDon1207?tab=repositories)
 
-_View more in the **Repositories** tab._
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=CongDon1207&theme=tokyonight&column=7" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CongDon1207&show_icons=true&theme=tokyonight" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CongDon1207&layout=compact&theme=tokyonight" alt="top langs" />
-</p>
-
-<p align="center">
-  <img src="https://github.com/CongDon1207/CongDon1207/blob/output/github-contribution-grid-snake.svg" alt="snake" />
-</p>
-
-### 🌐 Connect with Me
-
-<p align="center">
-  <a href="https://www.facebook.com/don1207" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
-  </a>
-  <a href="https://linkedin.com/in/your-profile" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-</p>
-
----
-
-<p align="center"><em>“Data is the new oil – refine it well!”</em></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CongDon1207/CongDon1207/output/github-contribution-grid-snake-dark.svg">
+  <img alt="GitHub contribution graph animated as a snake" src="https://raw.githubusercontent.com/CongDon1207/CongDon1207/output/github-contribution-grid-snake.svg">
+</picture>
